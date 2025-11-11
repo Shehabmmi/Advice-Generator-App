@@ -1,18 +1,35 @@
-# React + Vite
+# 🎯 Advice Generator App  
+_A simple, responsive advice generator built with React + TailwindCSS + axios._
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img width="1920" height="850" alt="Screen Shot 2025-11-10 at 7 08 51 PM" src="https://github.com/user-attachments/assets/f43b319e-30e1-4256-b068-8424c07c1929" />
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🔥 Overview
+This project is a clean and modern **Advice Generator App** that fetches random advice from the public **Advice Slip API**.  
+The UI is fully responsive and styled using **TailwindCSS**, with decorative lines created using CSS pseudo-elements (before/after).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Users can generate new advice by clicking the animated **dice button**.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Advice-Generator-App
-# Advice-Generator-App
+## ✨ Features
+✅ Fetch random advice from an external API  
+✅ Responsive modern UI using TailwindCSS  
+✅ Animated dice button  
+✅ Lucide-react icons integration  
+✅ Decorative lines using before/after pseudo-elements  
+✅ Clean and maintainable code  
+
+---
+
+## 🛠️ Tech Stack
+- **React** (Hooks)
+- **TailwindCSS**
+- **axios**
+- **lucide-react**
+
+
+```bash
+git clone https://github.com/your-username/advice-generator.git
